@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ingeniería & Control | Instalaciones eléctricas y automatización</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            azul: "#003366",
+            azul2: "#0055aa",
+            amarillo: "#ffcc00",
+            amarillo2: "#ffaa00",
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="font-sans bg-gray-50">
+
+  <!-- HERO -->
+  <section class="relative h-screen flex items-center justify-center text-center bg-cover bg-center" 
+    style="background-image: url('https://images.unsplash.com/photo-1581092586549-bc4b024f7111?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=60');">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <div class="relative z-10 text-white px-5 max-w-2xl">
+      <img src="logo.png" alt="Logo Ingeniería & Control" class="mx-auto mb-4 w-28" />
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Ingeniería & Control</h1>
+      <p class="text-lg mb-6">Soluciones profesionales en instalaciones eléctricas, mantenimiento industrial y automatización.</p>
+      <a href="#servicios" class="bg-amarillo hover:bg-amarillo2 text-black font-bold px-6 py-3 rounded-lg shadow-lg">Conoce Nuestros Servicios</a>
+    </div>
+  </section>
+
+  <!-- NAV -->
+  <nav class="bg-azul2 flex justify-center flex-wrap">
+    <a href="#inicio" class="text-white px-5 py-3 font-semibold hover:bg-azul">Inicio</a>
+    <a href="#misionvision" class="text-white px-5 py-3 font-semibold hover:bg-azul">Misión y Visión</a>
+    <a href="#servicios" class="text-white px-5 py-3 font-semibold hover:bg-azul">Servicios</a>
+    <a href="#otros-servicios" class="text-white px-5 py-3 font-semibold hover:bg-azul">Otros Servicios</a>
+    <a href="#galeria" class="text-white px-5 py-3 font-semibold hover:bg-azul">Galería</a>
+    <a href="#contacto" class="text-white px-5 py-3 font-semibold hover:bg-azul">Contacto</a>
+  </nav>
+
+  <!-- INICIO -->
+  <section id="inicio" class="py-12 px-5 text-center max-w-3xl mx-auto fade-in">
+    <h2 class="text-3xl font-bold text-azul mb-4">Bienvenido a Ingeniería & Control</h2>
+    <p class="text-lg">Ofrecemos soluciones profesionales en instalaciones eléctricas, mantenimiento industrial y automatización con tecnologías de vanguardia como PLC, HMI y sistemas inteligentes.</p>
+  </section>
+
+  <!-- MISION Y VISION -->
+  <section id="misionvision" class="py-12 px-5 max-w-4xl mx-auto text-center fade-in">
+    <h2 class="text-3xl font-bold text-azul mb-6">Misión y Visión</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div class="bg-white shadow-lg rounded-lg p-6">
+        <h3 class="text-2xl font-bold text-azul mb-3">Misión</h3>
+        <p class="text-gray-700">Brindar soluciones integrales en instalaciones eléctricas, mantenimiento industrial y automatización, garantizando seguridad, eficiencia energética y calidad en cada proyecto.</p>
+      </div>
+      <div class="bg-white shadow-lg rounded-lg p-6">
+        <h3 class="text-2xl font-bold text-azul mb-3">Visión</h3>
+        <p class="text-gray-700">Ser líderes en el sector eléctrico e industrial de Veracruz y México, destacándonos por la innovación, confiabilidad y compromiso con nuestros clientes y la comunidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="py-12 px-5 max-w-6xl mx-auto fade-in">
+    <h2 class="text-3xl font-bold text-center text-azul mb-10">Nuestros Servicios</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white shadow-lg rounded-lg p-6 text-center transition transform hover:-translate-y-2">
+        <h3 class="text-xl font-bold mb-2">Instalaciones Eléctricas</h3>
+        <p class="text-gray-700 mb-4">Diseño y ejecución de proyectos eléctricos residenciales, comerciales e industriales.</p>
+      </div>
+      <div class="bg-white shadow-lg rounded-lg p-6 text-center transition transform hover:-translate-y-2">
+        <h3 class="text-xl font-bold mb-2">Mantenimiento Industrial</h3>
+        <p class="text-gray-700 mb-4">Servicios preventivos y correctivos para equipos eléctricos y mecánicos.</p>
+      </div>
+      <div class="bg-white shadow-lg rounded-lg p-6 text-center transition transform hover:-translate-y-2">
+        <h3 class="text-xl font-bold mb-2">Automatización y Control</h3>
+        <p class="text-gray-700 mb-4">Implementación de soluciones con PLC, HMI, sensores y redes industriales.</p>
+      </div>
+      <div class="bg-white shadow-lg rounded-lg p-6 text-center transition transform hover:-translate-y-2">
+        <h3 class="text-xl font-bold mb-2">Otros Servicios</h3>
+        <p class="text-gray-700 mb-4">Instalaciones, reparaciones y soporte técnico especializado a empresas y hogares.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA DE OTROS SERVICIOS -->
+  <section id="otros-servicios" class="py-12 px-5 max-w-6xl mx-auto fade-in">
+    <h2 class="text-3xl font-bold text-center text-azul mb-10">Galería de Otros Servicios</h2>
+    <p class="text-center text-gray-700 mb-10">Conoce algunos de los trabajos realizados en instalación de cámaras, cercos eléctricos, plomería, sistemas de seguridad y más.</p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="overflow-hidden rounded-lg shadow-lg">
+        <img src="img/otros1.jpg" alt="Instalación de cámaras de seguridad" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-500">
+        <div class="p-4 text-center bg-white">
+          <h3 class="font-bold text-azul">Cámaras de Seguridad</h3>
+          <p class="text-sm text-gray-700">Instalación y configuración de sistemas CCTV e IP.</p>
+        </div>
+      </div>
+      <div class="overflow-hidden rounded-lg shadow-lg">
+        <img src="img/otros2.jpg" alt="Cerco eléctrico" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-500">
+        <div class="p-4 text-center bg-white">
+          <h3 class="font-bold text-azul">Cercos Eléctricos</h3>
+          <p class="text-sm text-gray-700">Instalación y mantenimiento de cercos perimetrales de seguridad.</p>
+        </div>
+      </div>
+      <div class="overflow-hidden rounded-lg shadow-lg">
+        <img src="img/otros3.jpg" alt="Sistemas Hidráulicos" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-500">
+        <div class="p-4 text-center bg-white">
+          <h3 class="font-bold text-azul">Reparaciones Hidráulicas</h3>
+          <p class="text-sm text-gray-700">Mantenimiento y reparación de tuberías y sistemas hidráulicos.</p>
+        </div>
+      </div>
+      <div class="overflow-hidden rounded-lg shadow-lg">
+        <img src="img/otros4.jpg" alt="Sistemas de alarma" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-500">
+        <div class="p-4 text-center bg-white">
+          <h3 class="font-bold text-azul">Sistemas de tratamiento de agua</h3>
+          <p class="text-sm text-gray-700">Instalación y venta de sistemas para tratamiento de agua.</p>
+        </div>
+      </div>
+      <div class="overflow-hidden rounded-lg shadow-lg">
+        <img src="img/otros5.jpg" alt="Cableado estructurado" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-500">
+        <div class="p-4 text-center bg-white">
+          <h3 class="font-bold text-azul">Cableado Estructurado</h3>
+          <p class="text-sm text-gray-700">Redes LAN y fibra óptica para sistemas empresariales.</p>
+        </div>
+      </div>
+      <div class="overflow-hidden rounded-lg shadow-lg">
+        <img src="img/otros6.jpg" alt="Consultoría técnica" class="w-full h-64 object-cover hover:scale-110 transition-transform duration-500">
+        <div class="p-4 text-center bg-white">
+          <h3 class="font-bold text-azul">Consultoría Técnica</h3>
+          <p class="text-sm text-gray-700">Asesoría profesional en proyectos eléctricos y automatización.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA DE PROYECTOS -->
+  <section id="galeria" class="py-12 px-5 max-w-6xl mx-auto fade-in">
+    <h2 class="text-3xl font-bold text-center text-azul mb-10">Galería de Proyectos</h2>
+    <p class="text-center text-gray-700 mb-10">Algunos de los trabajos realizados por nuestro equipo en instalaciones eléctricas, automatización y mantenimiento industrial.</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col">
+        <img src="img/proyecto1.jpg" class="w-full h-64 object-cover">
+        <div class="p-4 text-center flex flex-col justify-between">
+          <h3 class="text-lg font-bold text-azul mb-2">Instalación Eléctrica</h3>
+          <p class="text-gray-700 text-sm mb-4">Montaje y cableado en planta industrial.</p>
+          <button onclick="abrirModal('modal1')" class="bg-amarillo hover:bg-amarillo2 text-black font-semibold px-4 py-2 rounded-md shadow">Ver más detalles</button>
+        </div>
+      </div>
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col">
+        <img src="img/proyecto2.jpg" class="w-full h-64 object-cover">
+        <div class="p-4 text-center flex flex-col justify-between">
+          <h3 class="text-lg font-bold text-azul mb-2">Mantenimiento Industrial</h3>
+          <p class="text-gray-700 text-sm mb-4">Mantenimiento de motores eléctricos y bombas.</p>
+          <button onclick="abrirModal('modal2')" class="bg-amarillo hover:bg-amarillo2 text-black font-semibold px-4 py-2 rounded-md shadow">Ver más detalles</button>
+        </div>
+      </div>
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col">
+        <img src="img/proyecto3.jpg" class="w-full h-64 object-cover">
+        <div class="p-4 text-center flex flex-col justify-between">
+          <h3 class="text-lg font-bold text-azul mb-2">Automatización con PLC</h3>
+          <p class="text-gray-700 text-sm mb-4">Sistema con PLC Siemens y sensores industriales.</p>
+          <button onclick="abrirModal('modal3')" class="bg-amarillo hover:bg-amarillo2 text-black font-semibold px-4 py-2 rounded-md shadow">Ver más detalles</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALES -->
+  <div id="modal1" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+    <div class="bg-white rounded-lg shadow-xl max-w-lg w-full p-6 relative">
+      <button onclick="cerrarModal('modal1')" class="absolute top-2 right-3 text-gray-600 hover:text-black text-2xl">&times;</button>
+      <img src="img/proyecto1.jpg" class="rounded mb-4">
+      <h3 class="text-2xl font-bold text-azul mb-2">Instalación Eléctrica Industrial</h3>
+      <p class="text-gray-700 mb-4">Cableado, canalización y montaje de tableros Siemens en planta de Veracruz.</p>
+    </div>
+  </div>
+
+  <div id="modal2" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+    <div class="bg-white rounded-lg shadow-xl max-w-lg w-full p-6 relative">
+      <button onclick="cerrarModal('modal2')" class="absolute top-2 right-3 text-gray-600 hover:text-black text-2xl">&times;</button>
+      <img src="img/proyecto2.jpg" class="rounded mb-4">
+      <h3 class="text-2xl font-bold text-azul mb-2">Mantenimiento Industrial</h3>
+      <p class="text-gray-700 mb-4">Servicio preventivo y correctivo de motores, bombas y sistemas de control.</p>
+    </div>
+  </div>
+
+  <div id="modal3" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+    <div class="bg-white rounded-lg shadow-xl max-w-lg w-full p-6 relative">
+      <button onclick="cerrarModal('modal3')" class="absolute top-2 right-3 text-gray-600 hover:text-black text-2xl">&times;</button>
+      <img src="img/proyecto3.jpg" class="rounded mb-4">
+      <h3 class="text-2xl font-bold text-azul mb-2">Automatización con PLC</h3>
+      <p class="text-gray-700 mb-4">Automatización con PLC Siemens LOGO! y comunicación Modbus TCP/IP.</p>
+    </div>
+  </div>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="bg-gray-100 py-12 px-5 text-center fade-in">
+    <h2 class="text-3xl font-bold text-azul mb-5">Contáctanos</h2>
+    <p class="mb-5">Completa el formulario o envíanos un mensaje por WhatsApp.</p>
+
+    <div class="mb-6 space-y-2 text-gray-700">
+      <p><strong>📍 Dirección:</strong> Calle Salvador Díaz Miron #60, La Estanzuela, Veracruz, México</p>
+      <p><strong>📞 Teléfono:</strong> <a href="tel:+522284001372" class="text-blue-600 hover:underline">+52 2284001372</a></p>
+      <p><strong>✉ Correo:</strong> <a href="mailto:ingenieria.control@hotmail.com" class="text-blue-600 hover:underline">ingenieria.control@hotmail.com</a></p>
+      <p><strong>🕒 Horario:</strong> Lunes a Sábado de 8:00 a 18:00</p>
+    </div>
+
+    <iframe class="mx-auto mb-6 w-full max-w-xl h-64 rounded-lg shadow" 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.421147056433!2d-96.1423!3d19.1809!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85db3064c54c8c4d%3A0x1df7f1cce3d!2sVeracruz!5e0!3m2!1ses-419!2smx!4v1680000000000!5m2!1ses-419!2smx" 
+      allowfullscreen="" loading="lazy"></iframe>
+
+    <form action="https://formspree.io/f/maylbqvz" method="POST" class="bg-white shadow-lg rounded-lg p-6 max-w-md mx-auto space-y-3">
+      <input type="text" name="nombre" placeholder="Tu nombre" required class="border p-2 w-full rounded" />
+      <input type="email" name="email" placeholder="Tu correo" required class="border p-2 w-full rounded" />
+      <textarea name="mensaje" placeholder="Escribe tu mensaje" rows="5" required class="border p-2 w-full rounded"></textarea>
+      <button type="submit" class="bg-amarillo hover:bg-amarillo2 px-4 py-2 rounded font-bold w-full">Enviar Mensaje</button>
+    </form>
+
+    <a href="https://api.whatsapp.com/send?phone=522284001372&text=Hola%2C%20quisiera%20más%20información%20sobre%20sus%20servicios." target="_blank" 
+    class="inline-block mt-5 bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-bold shadow-lg">
+      💬 Escribir por WhatsApp
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-800 text-white text-center py-6 mt-10">
+    <p class="mb-2">&copy; 2025 Ingeniería & Control - Todos los derechos reservados</p>
+    <p class="text-sm">
+      📍 Calle Salvador Díaz Miron #60, La Estanzuela, Veracruz, México | 
+      📞 <a href="tel:+522284001372" class="text-blue-400 hover:underline">+52 2284001372</a> | 
+      ✉ <a href="mailto:ingenieria.control@hotmail.com" class="text-blue-400 hover:underline">ingenieria.control@hotmail.com</a>
+    </p>
+  </footer>
+
+  <script>
+    function abrirModal(id) {
+      const modal = document.getElementById(id);
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+    function cerrarModal(id) {
+      const modal = document.getElementById(id);
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    const elementos = document.querySelectorAll(".fade-in");
+    const mostrar = () => {
+      elementos.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top < window.innerHeight - 50) el.classList.add("show");
+      });
+    };
+    window.addEventListener("scroll", mostrar);
+    mostrar();
+  </script>
+</body>
+</html>
